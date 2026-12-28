@@ -1,0 +1,29 @@
+**Browse Evemnts**
+-** Given** the student is logged in
+-**When** they open  the Events section
+-**Then** upcoming cultural and sports events with dates are displayed
+
+** register for an  event**
+-**Given** registration is open and slots are available
+-**When** the student submits  the registrationb form
+-**Then*** registratio   is confirmed  and apperars  in their  profile 
+ 
+** View Registred Events  & Results**
+-**Given** the student  has registered for events 
+-**When** they open "My Activities"
+-**Then** entrolled events,schedules,and published results are shown
+
+ ** Create /Edit ?Cancel Event**
+-**Given** the adminstrator is  autherticated 
+-**When** event details are saved orrrr updated
+-**Then** the catalog reflects the changes immediately
+
+**Filter participation**
+-**Given** faculty is logged in 
+-**When** they filter by department or event
+-**Then** matching student  participantion records are displayed 
+
+**Export Reports**
+-**Given** participation records  exist
+-**WHen** faculty clicks  Export 
+-** Then** a downloadable attendance /participation report is generated
